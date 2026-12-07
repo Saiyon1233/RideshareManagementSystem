@@ -1,4 +1,4 @@
-# Rideshare / Carpool Management System
+# Rideshare Management System
 
 ![CI](https://github.com/ridham5/Rideshare-Carpool-Management-System/actions/workflows/ci.yml/badge.svg)
 
